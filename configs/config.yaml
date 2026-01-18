@@ -1,0 +1,19 @@
+training:
+  batch_size: 16
+  learning_rate: 0.001
+  epochs: 30
+
+data:
+  segment_length: 256
+  overlap: 0
+  noisy_data_path: "data/processed/noisy/"
+  clean_data_path: "data/processed/clean/"
+
+model:
+  lstm_hidden_size: 128
+  lstm_num_layers: 1
+  channel_attention_reduction: 16
+
+checkpoint:
+  save_path: "checkpoints/"
+  save_interval: 5
